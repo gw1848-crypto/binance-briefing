@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Binance 工作日早报</title>
+    <link rel="stylesheet" href="./styles.css?v=2" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <section>
+          <p class="eyebrow">Binance Market Briefing</p>
+          <h1>工作日早报</h1>
+          <p id="stamp" class="muted">正在获取公开市场数据...</p>
+        </section>
+        <section class="actions">
+          <label class="search" for="symbolSearch">
+            <span>查询</span>
+            <input id="symbolSearch" type="search" placeholder="BTCUSDT" autocomplete="off" />
+          </label>
+          <button id="refreshBtn" type="button">刷新</button>
+        </section>
+      </header>
+
+      <section class="cards">
+        <article class="card span-2" id="listingCard">
+          <div class="card-head">
+            <span class="card-index">01</span>
+            <div>
+              <h2>近一周新币与新交易对</h2>
+              <p>Binance 官方公告源</p>
+            </div>
+          </div>
+          <div id="listingBody" class="announcement-list"></div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <span class="card-index">02</span>
+            <div>
+              <h2>24h 交易量前十</h2>
+              <p>Spot USDT quoteVolume</p>
+            </div>
+          </div>
+          <div id="volumeBody" class="table-list"></div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <span class="card-index">03</span>
+            <div>
+              <h2>24h 涨幅前十</h2>
+              <p>Spot USDT priceChangePercent</p>
+            </div>
+          </div>
+          <div id="gainersBody" class="table-list"></div>
+        </article>
+      </section>
+
+      <section class="detail-panel" id="detailPanel" aria-live="polite">
+        <div class="detail-empty">
+          点开任意币种，或在右上角输入交易对，查看价格、盘口与近 7 日日线。
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
